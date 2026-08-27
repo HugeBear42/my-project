@@ -1,1 +1,1 @@
-'console.log("Hello Git my lovely friend!");' 
+'console.log("Hello Git my lovely friend...");' 
